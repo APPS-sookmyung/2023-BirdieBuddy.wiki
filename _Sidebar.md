@@ -1,8 +1,8 @@
 # 🔊 [Usage Explanation](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/Usage-Explanation)
 [Project ReadMe](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/Project-Explanation-ReadMe)
 
-# 📑 Dev Process Recordings
-**-BackEnd**
+# 📑 Notes on Dev Process
+[**-BackEnd**]()
 <details>
 <summary>Developed Pages</summary>
 
@@ -22,7 +22,7 @@
 
 <br>
 
-**-FrontEnd**
+[**-FrontEnd**]()
 <details>
 <summary>Developed Pages</summary>
 
