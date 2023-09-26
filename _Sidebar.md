@@ -2,7 +2,7 @@
 [Project ReadMe](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/Project-Explanation-ReadMe)
 
 # 📑 [Notes on Dev Process](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/Notes-on-Dev-Process)
-### [BackEnd]()
+### [BackEnd](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/List-of-BackEnd-Notes)
 <details>
 <summary>Developed Pages</summary>
 
