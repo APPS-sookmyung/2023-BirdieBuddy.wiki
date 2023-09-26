@@ -20,7 +20,7 @@ img src와 연결할 요소가 없다.
 **해결책:**  
 src와 연결할게 없으면 *file.files를 url로 전환*이라도 시켜야한다. 
 => **readAsDataURL()** 메서드를 쓰자    
-![image](https://github.com/APPS-sookmyung/2023-BirdieBuddy/assets/102286920/ddb83884-891e-4f89-80a7-6822aa3180a6)
+![image](https://github.com/APPS-sookmyung/2023-BirdieBuddy/assets/102286920/ddb83884-891e-4f89-80a7-6822aa3180a6)   
 (사실 addEventListener 말고도 onLoad써도 된다.)
 1. new FileReader()을 만든다
 2. FileReader이 실행됐을 때 그 결과로 무엇을 할 지가 적힌 함수를 적는다.
