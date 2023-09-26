@@ -21,7 +21,7 @@
 </details>
 
 
-### [FrontEnd]()
+### [FrontEnd](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/List-of-FrontEnd-Notes)
 <details>
 <summary>Developed Pages</summary>
 
