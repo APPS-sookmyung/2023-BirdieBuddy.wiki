@@ -20,7 +20,6 @@
 * [**ViewRecordPage**]()
 </details>
 
-<br>
 
 ### [FrontEnd]()
 <details>
