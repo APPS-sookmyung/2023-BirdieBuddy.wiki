@@ -5,5 +5,5 @@ The notes contain the following:
 3. What was _difficult_
 <br>
 
-* [Backend Notes]()
+* [Backend Notes](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/List-of-BackEnd-Notes)
 * [Frontend Notes](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/List-of-FrontEnd-Notes)
