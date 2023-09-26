@@ -3,6 +3,9 @@
 # 📑 Dev Process Recordings
 ## BackEnd
 ## FrontEnd
+<details>
+<summary>Developed Pages</summary>
+
 * ### AskPage
 * ### BadgePage
 * ### BirdPage
@@ -15,3 +18,4 @@
 * ### RecordPage
 * ### StartPage
 * ### ViewRecordPage
+</details>
