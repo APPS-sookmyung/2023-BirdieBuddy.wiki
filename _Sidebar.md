@@ -2,7 +2,7 @@
 [Project ReadMe](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/Project-Explanation-ReadMe)
 
 # 📑 Dev Process Recordings
-## BackEnd
+**-BackEnd**
 <details>
 <summary>Developed Pages</summary>
 
@@ -20,7 +20,10 @@
 * ### ViewRecordPage
 </details>
 
-## FrontEnd
+<br>
+<br>
+
+**-FrontEnd**
 <details>
 <summary>Developed Pages</summary>
 
