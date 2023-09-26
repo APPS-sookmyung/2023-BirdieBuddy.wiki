@@ -29,7 +29,7 @@
 * **Front(React.js)**: 정민주
 * **Back(Spring)**: 김진영, 문채일, 최민선
 
-## Team Discussions :baby_chick:
+## In-depth Explanation :baby_chick:
 https://splashy-wishbone-068.notion.site/43fdb42ec0f2409087a678ba457c3b0e
 
 ## Discussion Time :owl:
