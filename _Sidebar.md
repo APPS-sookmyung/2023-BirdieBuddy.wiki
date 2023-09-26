@@ -1,5 +1,5 @@
 # 🔊 Usage Explanation
-[Project ReadMe]()
+[Project ReadMe](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/Project-Explanation-ReadMe)
 
 # 📑 Dev Process Recordings
 ## BackEnd
