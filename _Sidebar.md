@@ -2,40 +2,40 @@
 [Project ReadMe](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/Project-Explanation-ReadMe)
 
 # 📑 Notes on Dev Process
-[**-BackEnd**]()
+### [BackEnd]()
 <details>
 <summary>Developed Pages</summary>
 
-* ### AskPage
-* ### BadgePage
-* ### BirdPage
-* ### EncyclopediaPage
-* ### FamilyEncyclopediaPage
-* ### FamilySearchPage
-* ### MyPage
-* ### NewsPage
-* ### PictureEncyclopediaPage
-* ### RecordPage
-* ### StartPage
-* ### ViewRecordPage
+* [**AskPage**]()
+* [**BadgePage**]()
+* [**BirdPage**]()
+* [**EncyclopediaPage**]()
+* [**FamilyEncyclopedia**]()
+* [**FamilySearchPage**]()
+* [**MyPage**]()
+* [**NewsPage**]()
+* [**PictureEncyclopediaPage**]()
+* [**RecordPage**]()
+* [**StartPage**]()
+* [**ViewRecordPage**]()
 </details>
 
 <br>
 
-[**-FrontEnd**]()
+### [FrontEnd]()
 <details>
 <summary>Developed Pages</summary>
 
-* ### AskPage
-* ### BadgePage
-* ### BirdPage
-* ### EncyclopediaPage
-* ### FamilyEncyclopediaPage
-* ### FamilySearchPage
-* ### MyPage
-* ### NewsPage
-* ### PictureEncyclopediaPage
-* ### RecordPage
-* ### StartPage
-* ### ViewRecordPage
+* [**AskPage**]()
+* [**BadgePage**]()
+* [**BirdPage**]()
+* [**EncyclopediaPage**]()
+* [**FamilyEncyclopedia**]()
+* [**FamilySearchPage**]()
+* [**MyPage**]()
+* [**NewsPage**]()
+* [**PictureEncyclopediaPage**]()
+* [**RecordPage**]()
+* [**StartPage**]()
+* [**ViewRecordPage**]()
 </details>
