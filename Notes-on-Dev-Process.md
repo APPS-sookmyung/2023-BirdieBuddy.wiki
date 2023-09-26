@@ -6,4 +6,4 @@ The notes contain the following:
 <br>
 
 * [Backend Notes]()
-* [Frontend Notes]()
+* [Frontend Notes](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/List-of-FrontEnd-Notes)
