@@ -144,6 +144,10 @@ export { myfunction1, myfunction2}
 ```js
 import {$} from '../src/util.js'
 import {buttonline} from '../src/buttonline.js';
+import * as say from './say.js';
+
+say.sayHi('John');
+say.sayBye('John');
 ```
 이런 식으로 import하기
 
@@ -152,6 +156,17 @@ import {buttonline} from '../src/buttonline.js';
 <script src="./pictureEncyclopedia.js" type="module"></script>
 ```
 import를 받는 js 파일이 연결하는 html 파일에 type="module"을 넣어 준다.
+
+<a href="https://ko.javascript.info/import-export">참고</a>
+
+---
+## 탭에 보이는 페이지 로고 (favicon)         
+```html
+<link rel="icon" href="../StartPage/birdOfKoreaLogo.png" type="image/x-icon">
+```  
+Its that little icon on the left side of a tab or a browser window:       
+![image](https://github.com/APPS-sookmyung/2023-BirdieBuddy/assets/102286920/ba7877d5-4192-465e-a1c1-1f7c591d8e33)
+
 
 
 
