@@ -25,6 +25,7 @@
 <details>
 <summary>Developed Pages</summary>
 
+* [**Entire Process**]()
 * [**AskPage**]()
 * [**BadgePage**]()
 * [**BirdPage**]()
