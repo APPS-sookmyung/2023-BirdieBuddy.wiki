@@ -25,7 +25,7 @@
 <details>
 <summary>Developed Pages</summary>
 
-* [**Entire Process**]()
+* [**Entire Process**](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/Entire-Process)
 * [**AskPage**]()
 * [**BadgePage**]()
 * [**BirdPage**]()
