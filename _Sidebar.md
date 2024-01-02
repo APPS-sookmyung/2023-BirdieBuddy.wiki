@@ -27,7 +27,7 @@
 
 * [**Entire Process**](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/Entire-Process)
 * [**AskPage**]()
-* [**BadgePage**]()
+* [**BadgePage**](https://github.com/APPS-sookmyung/2023-BirdieBuddy/wiki/Badge-Page)
 * [**BirdPage**]()
 * [**EncyclopediaPage**]()
 * [**FamilyEncyclopedia**]()
