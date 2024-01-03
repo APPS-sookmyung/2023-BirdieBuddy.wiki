@@ -146,6 +146,7 @@ import {$} from '../src/util.js'
 import {buttonline} from '../src/buttonline.js';
 import * as say from './say.js';
 
+buttonline();
 say.sayHi('John');
 say.sayBye('John');
 ```
