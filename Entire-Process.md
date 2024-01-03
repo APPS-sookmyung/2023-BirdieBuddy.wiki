@@ -167,6 +167,23 @@ import를 받는 js 파일이 연결하는 html 파일에 type="module"을 넣�
 Its that little icon on the left side of a tab or a browser window:       
 ![image](https://github.com/APPS-sookmyung/2023-BirdieBuddy/assets/102286920/ba7877d5-4192-465e-a1c1-1f7c591d8e33)
 
+---
+## Spellcheck 빨간 줄 없애기     
+![image](https://github.com/APPS-sookmyung/2023-BirdieBuddy/assets/102286920/83e39b24-2294-4297-b896-861b57099858)      
+별로 안 예뻐 보인다.  
+이거는 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/spellcheck">spellcheck="false"</a>로 해결한다.
+```html
+<input type="text" spellcheck="false">
+```
+   
+---
+## Autocomplete 끄기
+![image](https://github.com/APPS-sookmyung/2023-BirdieBuddy/assets/102286920/3a788f5c-a64f-4ebc-a162-4590a7680a55)      
+난잡해 보인다.     
+이거는 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete">autocomplete="off"</a>로 해결한다.
+```html
+<input type="text" id="id" autocomplete="off" placeholder="Email" style="color:white">
+```
 
 
 
